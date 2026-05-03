@@ -38,7 +38,7 @@ And enforces the technical rules:
 ### Claude Code (user-level)
 
 ```bash
-git clone https://github.com/denniswidehammar/naturlig-svenska.git ~/.claude/skills/naturlig-svenska
+git clone https://github.com/denniswjpg/naturlig-svenska.git ~/.claude/skills/naturlig-svenska
 ```
 
 The skill auto-loads on next session. Trigger it implicitly by asking Claude for any Swedish output, or explicitly with `/naturlig-svenska`.
@@ -46,7 +46,7 @@ The skill auto-loads on next session. Trigger it implicitly by asking Claude for
 ### Claude Code (project-level)
 
 ```bash
-git clone https://github.com/denniswidehammar/naturlig-svenska.git .claude/skills/naturlig-svenska
+git clone https://github.com/denniswjpg/naturlig-svenska.git .claude/skills/naturlig-svenska
 ```
 
 ### skills.sh
