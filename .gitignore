@@ -3,3 +3,8 @@
 .idea/
 .vscode/
 node_modules/
+
+# marketing assets generated locally, hosted as GitHub social preview instead
+*.png
+*.jpg
+*.webp

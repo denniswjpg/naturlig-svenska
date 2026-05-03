@@ -30,12 +30,39 @@ And enforces the technical rules:
 ## Who it's for
 
 - Developers shipping Swedish-language products who don't want their UI copy to feel translated
-- Writers and marketers using Claude for Swedish drafts
+- Writers and marketers using Claude or ChatGPT for Swedish drafts
 - Anyone whose Swedish output should pass for native and currently doesn't
 
-## Installation
+## Använd direkt i ChatGPT eller Claude (no install)
 
-This repo ships in two formats from one source. Pick whichever your workflow uses.
+Du behöver inget konto eller verktyg utöver chatten du redan använder. Två vägar, båda funkar i alla versioner.
+
+### Väg 1: Klistra in innehållet (funkar alltid, gratis och betalt)
+
+1. Öppna [SKILL.md på GitHub](https://github.com/denniswjpg/naturlig-svenska/blob/main/skills/naturlig-svenska/SKILL.md) och klicka på **Raw**.
+2. Markera allt med Cmd+A (Ctrl+A på Windows) och kopiera.
+3. Öppna en ny chatt i ChatGPT eller Claude. Skriv den här raden först, klistra sen in det du kopierat:
+
+> Följ riktlinjerna nedan för all svensk text du producerar i den här konversationen.
+> ⏎
+> *(klistra in hela SKILL.md här)*
+
+4. Skicka. Be sen om vad du vill på svenska som vanligt, modellen håller sig till riktlinjerna i chatten.
+
+### Väg 2: Ladda upp filen som kunskap (om du har Plus eller Pro)
+
+Smidigare om du jobbar mycket på svenska, eftersom du slipper klistra in varje gång.
+
+- **ChatGPT Plus**: skapa ett Project, dra in `SKILL.md` som knowledge file, sätt project-instruktionen till "Följ riktlinjerna i SKILL.md för all svensk text."
+- **Claude.ai Pro**: skapa ett Project, ladda upp `SKILL.md` under "Project knowledge", lägg till samma instruktion under "Custom instructions".
+
+Hämta filen från [GitHub-repo:t](https://github.com/denniswjpg/naturlig-svenska/blob/main/skills/naturlig-svenska/SKILL.md) (Raw → spara som).
+
+> **Snabb genväg om browsing är på:** klistra in URL:en https://raw.githubusercontent.com/denniswjpg/naturlig-svenska/main/skills/naturlig-svenska/SKILL.md och be modellen följa filen. Funkar ibland, men inte alltid. Säger modellen att den inte kan komma åt URL:en, gå till väg 1.
+
+## Installation as a real Skill (for developers)
+
+This repo ships as a Claude Skill in two formats from one source. Pick whichever your workflow uses.
 
 ### Option 1 — skills.sh (recommended for Claude Code, Codex, Cursor, OpenCode)
 
