@@ -98,7 +98,6 @@ Techtermer som är instängda i produktkretsar hör inte hemma i texter till van
 
 | Jargong | I konsumenttext, skriv |
 |---|---|
-| alfa, beta | första testperioden, tidig version, testfas |
 | onboarding | komma igång, första stegen |
 | churn | kundbortfall, att folk slutar |
 | engagement | användning, att folk fastnar |
@@ -207,18 +206,15 @@ Det här testet är viktigare än alla andra tillsammans.
 ## Checklista
 
 1. Sammanfattade jag historien innan jag började skriva?
-2. Skrev jag på berättarnivå — inte mening för mening?
+2. Skrev jag på berättarnivå, inte mening för mening?
 3. Ingen em-dash-användning som klister mellan påståenden?
 4. Inga staplade tre-parallella korta meningar?
 5. Ingen "tre saker"/"fem skäl"-reflex där det inte är motiverat?
 6. Inga mekaniskt översatta metaforer kvar?
-7. Ingen jargong som vanliga användare inte förstår (alfa, onboarding, churn)?
-8. Ingen onödig produktpersonifiering?
-9. V2-ordföljd, modalpartiklar, `du`-tilltal?
-10. Inga anglicismer från standardlistan?
-11. Versaler bara där de ska vara? Inga Title Case-rubriker?
-12. Svensk typografi (decimalkomma, inget Oxfordkomma, svenskt datum)?
-13. Hänger sektionerna ihop berättarmässigt?
-14. **Skulle en svensk författare från noll ha skrivit så här?**
+7. Inga anglicismer från standardlistan?
+8. Versaler bara där de ska vara? Inga Title Case-rubriker?
+9. Svensk typografi (decimalkomma, inget Oxfordkomma, svenskt datum)?
+10. Hänger sektionerna ihop berättarmässigt?
+11. **Skulle en svensk författare ha skrivit så här?**
 
-Om fråga 14 är nej — tillbaka till narrativnivå. Inte till ordnivå. Allt annat är kosmetika om grunden är fel.
+Om fråga 11 är nej — tillbaka till narrativnivå. Inte till ordnivå. Allt annat är kosmetika om grunden är fel.
