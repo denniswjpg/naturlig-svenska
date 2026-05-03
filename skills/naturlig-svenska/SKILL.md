@@ -2,8 +2,8 @@
 name: naturlig-svenska
 description: Svensk copy-fix — rewrite, generate or polish any Swedish text (emails, landing pages, comments, READMEs, commit messages, marketing copy). Operates at narrative level first, then catches AI-tells like em-dash-as-glue, thread metaphors, stacked short sentences, rule-of-three reflex, and enforces Swedish typography and V2 word order. Trigger for any Swedish output, even short replies.
 version: 1.0.0
-license: MIT
-author: denniswidehammar
+license: Apache-2.0
+author: denniswjpg
 tags:
   - swedish
   - svenska

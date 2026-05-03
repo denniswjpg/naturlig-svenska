@@ -35,35 +35,51 @@ And enforces the technical rules:
 
 ## Installation
 
-### Claude Code (user-level)
+This repo ships in two formats from one source. Pick whichever your workflow uses.
+
+### Option 1 — skills.sh (recommended for Claude Code, Codex, Cursor, OpenCode)
 
 ```bash
-git clone https://github.com/denniswjpg/naturlig-svenska.git ~/.claude/skills/naturlig-svenska
+# Install globally
+npx skills add denniswjpg/naturlig-svenska -g
+
+# Or install into the current project
+npx skills add denniswjpg/naturlig-svenska
 ```
 
-The skill auto-loads on next session. Trigger it implicitly by asking Claude for any Swedish output, or explicitly with `/naturlig-svenska`.
+Works with Claude Code, Codex, Cursor, OpenCode and 50+ other agents via the [`skills` CLI](https://github.com/vercel-labs/skills). The skill auto-loads on next session and triggers whenever you ask Claude for Swedish output.
 
-### Claude Code (project-level)
+### Option 2 — Claude Code Plugin Marketplace (official)
+
+From inside Claude Code:
+
+```text
+/plugin marketplace add denniswjpg/naturlig-svenska
+/plugin install naturlig-svenska@denniswjpg
+```
+
+Versioned via the manifest, auto-updates on `/plugin marketplace update`. Skill is namespaced as `/naturlig-svenska:naturlig-svenska` for explicit invocation, but Claude triggers it automatically based on context.
+
+### Option 3 — Manual
+
+Clone or copy `skills/naturlig-svenska/` into any directory Claude reads as a skill source (`~/.claude/skills/`, `.claude/skills/`, or similar):
 
 ```bash
-git clone https://github.com/denniswjpg/naturlig-svenska.git .claude/skills/naturlig-svenska
+git clone https://github.com/denniswjpg/naturlig-svenska.git
+cp -r naturlig-svenska/skills/naturlig-svenska ~/.claude/skills/
 ```
 
-### skills.sh
-
-Search for `naturlig-svenska` in the registry and install via the standard skills.sh workflow.
-
-### Manual
-
-Drop `SKILL.md` into any directory Claude reads as a skill source. The frontmatter and body together are the skill — no build step, no dependencies.
+The frontmatter and body of `SKILL.md` together are the skill — no build step, no dependencies.
 
 ## Files
 
-| File | Purpose |
+| Path | Purpose |
 |---|---|
-| `SKILL.md` | The skill itself — frontmatter + instructions Claude loads |
-| `README.md` | This file — marketplace listing and human-readable overview |
-| `LICENSE` | MIT |
+| `skills/naturlig-svenska/SKILL.md` | The skill itself — frontmatter + instructions Claude loads |
+| `.claude-plugin/plugin.json` | Plugin manifest for the Claude Code Plugin Marketplace |
+| `.claude-plugin/marketplace.json` | Marketplace catalog (this repo doubles as a one-plugin marketplace) |
+| `README.md` | This file — listing and human-readable overview |
+| `LICENSE` | Apache-2.0 |
 
 ## Philosophy
 
@@ -77,4 +93,4 @@ Issues and pull requests welcome. Particularly useful: new AI-tells you've spott
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Apache-2.0 — see [LICENSE](LICENSE). Permissive open source: anyone can use, modify, and redistribute, including in commercial work, with attribution and the standard patent grant. Contributions are licensed under the same terms.

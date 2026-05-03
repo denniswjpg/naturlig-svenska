@@ -1,0 +1,19 @@
+{
+  "name": "naturlig-svenska",
+  "description": "Svensk copy-fix — rewrites and polishes Swedish text to read as native, not translated. Catches AI-tells like em-dash glue, mechanical metaphor translation, rule-of-three reflex, and enforces Swedish typography and V2 word order.",
+  "version": "1.0.0",
+  "author": {
+    "name": "denniswjpg"
+  },
+  "homepage": "https://github.com/denniswjpg/naturlig-svenska",
+  "repository": "https://github.com/denniswjpg/naturlig-svenska",
+  "license": "Apache-2.0",
+  "keywords": [
+    "swedish",
+    "svenska",
+    "copywriting",
+    "localization",
+    "writing",
+    "i18n"
+  ]
+}
